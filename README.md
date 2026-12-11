@@ -24,10 +24,10 @@
 
 <p>
   <img src="04-login.JPG" width="240" alt="Вход в аккаунт">
+  <img src="04-login-2.JPG" width="240" alt="Авторизация">
   <img src="01-connect.JPG" width="240" alt="Подключение и список серверов">
   <img src="02-subscription.JPG" width="240" alt="Подписка и тарифы">
   <img src="03-wheel.JPG" width="240" alt="Колесо удачи">
-  <img src="04-login-2.JPG" width="240" alt="Авторизация">
 </p>
 
 ## Платформы
